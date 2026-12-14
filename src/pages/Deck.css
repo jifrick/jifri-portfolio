@@ -46,8 +46,8 @@
 }
 
 .intro-copy h1 {
-  font-size: clamp(84px, min(12vw, 18vh), 185px);
-  letter-spacing: -.075em;
+  font-size: clamp(66px, min(8.5vw, 13vh), 126px);
+  letter-spacing: -.062em;
   font-weight: 600;
   line-height: 1;
   padding-right: .07em;
@@ -203,7 +203,7 @@
   .studio-cta { font-size: 14px; gap: 8px; }
   .studio-cta span { width: 36px; height: 36px; }
   .intro-stage { padding-top: 108px; }
-  .intro-copy h1 { font-size: clamp(69px, 20vw, 112px); }
+  .intro-copy h1 { font-size: clamp(51px, 15vw, 82px); }
   .intro-copy p { max-width: 90%; font-size: 19px; }
   .profile-links { margin-top: 20px; font-size: 13px; }
   .profile-links a { padding: 0 11px; }

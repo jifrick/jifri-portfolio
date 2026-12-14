@@ -1,3 +1,5 @@
+import { useState } from 'react';
+import { WorkBoard } from '../components/WorkBoard';
 import { Link, useSearchParams } from 'react-router-dom';
 import { SEO } from '../components/SEO';
 import { PortfolioGrid } from '../components/PortfolioGrid';
@@ -11,6 +13,7 @@ const filters = [
 ];
 
 export function Work() {
+  const [showBoard, setShowBoard] = useState(false);
   const [searchParams] = useSearchParams();
   const selected = filters.find((filter) => filter.value === searchParams.get('type'))?.value ?? '';
   const projects = selected ? PROJECTS.filter((project) => project.collection === selected) : PROJECTS;
@@ -33,8 +36,11 @@ export function Work() {
               {filter.label}
             </Link>
           ))}
+          <button className="board-switch" aria-pressed={showBoard} onClick={() => setShowBoard(!showBoard)}>
+            {showBoard ? 'Show grid' : 'Play with projects'}
+          </button>
         </nav>
-        <PortfolioGrid projects={projects} />
+        {showBoard ? <WorkBoard key={selected} projects={projects} /> : <PortfolioGrid projects={projects} />}
       </section>
     </main>
   );

@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { SEO } from '../components/SEO';
-import { PortfolioGrid } from '../components/PortfolioGrid';
+import { WorkBoard } from '../components/WorkBoard';
 import { PROJECTS } from '../data/projects';
 import './Portfolio.css';
 import './Deck.css';
@@ -45,10 +45,9 @@ function ContactBar() {
   );
 }
 
-const featuredIds = ['yawmatic', 'rental-book', 'badrulhuda', 'webinvite'];
+const featured = PROJECTS.filter((project) => project.imageSrc);
 
 export function Home() {
-  const featured = featuredIds.flatMap((id) => PROJECTS.filter((project) => project.id === id));
 
   return (
     <main>
@@ -78,13 +77,13 @@ export function Home() {
         <ContactBar />
       </header>
 
-      <section className="portfolio-section" aria-labelledby="selected-work">
+      <section className="portfolio-section featured-board" aria-labelledby="selected-work">
         <div className="container">
           <div className="portfolio-section-head">
             <h2 id="selected-work">Selected work</h2>
             <Link className="portfolio-inline" to="/work">All projects <span aria-hidden="true">↗</span></Link>
           </div>
-          <PortfolioGrid projects={featured} />
+          <WorkBoard projects={featured} />
         </div>
       </section>
 
