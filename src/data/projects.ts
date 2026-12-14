@@ -18,7 +18,7 @@ export interface Project {
   name: string;
   category: string;
   collection: 'yawmatic' | 'independent';
-  status: 'Building' | 'Preparing for launch' | 'Live' | 'Prototype' | 'Demo available';
+  status: 'Building' | 'Preparing for launch' | 'Live' | 'Prototype' | 'Demo included';
   year?: string;
   coreHeadline: string;
   shortDescription: string;
@@ -294,6 +294,7 @@ export const PROJECTS: Project[] = [
       "Handover coordination"
     ],
     "imageSrc": "/assets/projects/kaithaangu.png",
+    "liveUrl": "https://kaithaangu.vercel.app/",
     "number": "06",
     "isPrimary": false
   },
@@ -322,6 +323,7 @@ export const PROJECTS: Project[] = [
       "Moderation"
     ],
     "imageSrc": "/assets/projects/helplink.webp",
+    "liveUrl": "https://helplink-flame.vercel.app/",
     "number": "07",
     "isPrimary": false
   },
@@ -330,7 +332,7 @@ export const PROJECTS: Project[] = [
     "name": "FreshFlow",
     "category": "Food supply software",
     "collection": "independent",
-    "status": "Demo available",
+    "status": "Demo included",
     "coreHeadline": "A workspace for suppliers managing fresh stock.",
     "shortDescription": "A demo that helps suppliers prioritize fresh inventory and compare it with buyer demand.",
     "longDescription": "FreshFlow helps suppliers identify stock that needs attention, compare available actions with buyer demand, and record the outcome. The interactive demo uses sample inventory and offers.",
@@ -420,6 +422,168 @@ export const PROJECTS: Project[] = [
       "Three.js"
     ],
     "number": "11",
+    "isPrimary": false
+  },
+  {
+    "id": "yawmi",
+    "number": "12",
+    "name": "Yawmi Estimate Maker",
+    "category": "Business tools",
+    "collection": "yawmatic",
+    "status": "Live",
+    "coreHeadline": "An estimate builder for service businesses.",
+    "shortDescription": "Build an itemized estimate and download a client-ready PDF.",
+    "longDescription": "Yawmi calculates totals from editable line items, discounts, and taxes. It saves drafts in the browser and produces both a downloadable PDF and a print view.",
+    "liveUrl": "https://yawmi.yawmatic.online/",
+    "githubUrl": "https://github.com/jifrick/yawmi-estimates",
+    "role": [
+      "Product design",
+      "Web development"
+    ],
+    "techStack": [
+      "JavaScript",
+      "Vite",
+      "jsPDF"
+    ],
+    "isPrimary": false
+  },
+  {
+    "id": "yawmatic-keep",
+    "number": "13",
+    "name": "Yawmatic Keep",
+    "category": "Document management",
+    "collection": "yawmatic",
+    "status": "Live",
+    "coreHeadline": "A document vault designed to work offline.",
+    "shortDescription": "Organize documents and bills on your device and track renewal dates.",
+    "longDescription": "Keep uses browser storage for files, with expiry reminders and tools for extracting text from PDFs and images. Optional sync covers document metadata.",
+    "liveUrl": "https://keep.yawmatic.online/",
+    "githubUrl": "https://github.com/jifrick/yawmatic-keep",
+    "role": [
+      "Product design",
+      "Web development"
+    ],
+    "techStack": [
+      "Next.js",
+      "IndexedDB",
+      "PDF.js",
+      "Tesseract.js"
+    ],
+    "isPrimary": false
+  },
+  {
+    "id": "yawmatic-moments",
+    "number": "14",
+    "name": "Yawmatic Moments",
+    "category": "Event publishing",
+    "collection": "yawmatic",
+    "status": "Live",
+    "coreHeadline": "Event posters and agendas from one editor.",
+    "shortDescription": "Design an event poster and matching agenda, then export them to share.",
+    "longDescription": "Moments creates poster and story PNGs, plus a printable PDF agenda. Drafts are stored on the current device and exports are generated in the browser.",
+    "liveUrl": "https://moments.yawmatic.online/",
+    "githubUrl": "https://github.com/jifrick/yawmatic-moments",
+    "role": [
+      "Product design",
+      "Web development"
+    ],
+    "techStack": [
+      "TypeScript",
+      "Vite",
+      "IndexedDB"
+    ],
+    "isPrimary": false
+  },
+  {
+    "id": "developer-tools",
+    "number": "15",
+    "name": "Yawmatic Developer Tools",
+    "category": "Browser tools",
+    "collection": "yawmatic",
+    "status": "Live",
+    "coreHeadline": "Five utilities for designers and web developers.",
+    "shortDescription": "A suite covering color, typography, images, page metadata, and motion.",
+    "longDescription": "Palette checks color contrast, Type Studio previews type scales, Image Lab processes images, Meta Preview shows page metadata previews, and Motion Studio creates web animations. The tools share one codebase and have individual web addresses.",
+    "liveUrl": "https://yawmatic.online/products#developer",
+    "githubUrl": "https://github.com/jifrick/yawmatic-devtools",
+    "role": [
+      "Product design",
+      "Web development"
+    ],
+    "techStack": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Canvas"
+    ],
+    "isPrimary": false
+  },
+  {
+    "id": "website-planner",
+    "number": "16",
+    "name": "Yawmatic Website Planner",
+    "category": "Website planning",
+    "collection": "yawmatic",
+    "status": "Live",
+    "coreHeadline": "A starting point for planning a small business website.",
+    "shortDescription": "Turn a project idea into a page map, homepage outline, and launch checklist.",
+    "longDescription": "The planner prompts business owners for the decisions that shape a website brief and translates their answers into a suggested structure and launch checklist.",
+    "liveUrl": "https://yawmatic.online/website-planner",
+    "role": [
+      "Product design",
+      "Web development"
+    ],
+    "techStack": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "isPrimary": false
+  },
+  {
+    "id": "yawmatic-skills",
+    "number": "17",
+    "name": "Yawmatic Skills",
+    "category": "AI workflows",
+    "collection": "yawmatic",
+    "status": "Live",
+    "coreHeadline": "Downloadable workflows for recurring creative and business tasks.",
+    "shortDescription": "An AI workflow library for creators, small businesses, and web teams.",
+    "longDescription": "The library includes worked examples and lets visitors download individual workflows or a collection. It covers tasks such as planning videos, writing business content, and preparing website launches.",
+    "liveUrl": "https://yawmatic.online/skills",
+    "githubUrl": "https://github.com/jifrick/yawmatic-skills",
+    "role": [
+      "Product design",
+      "Web development"
+    ],
+    "techStack": [
+      "Markdown",
+      "HTML",
+      "CSS"
+    ],
+    "isPrimary": false
+  },
+  {
+    "id": "paperplay",
+    "number": "18",
+    "name": "PaperPlay",
+    "category": "Interactive web app",
+    "collection": "yawmatic",
+    "status": "Live",
+    "coreHeadline": "Notebook games rebuilt for the browser.",
+    "shortDescription": "A collection of interactive notebook games with a paper-inspired interface.",
+    "longDescription": "PaperPlay brings familiar notebook games into one browser app. It includes dedicated game screens and deterministic game logic covered by automated tests.",
+    "liveUrl": "https://paperplay.yawmatic.online/",
+    "githubUrl": "https://github.com/jifrick/paperplay",
+    "role": [
+      "Product design",
+      "Web development"
+    ],
+    "techStack": [
+      "React",
+      "TypeScript",
+      "Vite"
+    ],
     "isPrimary": false
   }
 ];

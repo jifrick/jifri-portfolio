@@ -45,7 +45,7 @@ export function Home() {
             <h2 id="founder-heading">Yawmatic</h2>
           </div>
           <div>
-            <p>I founded Yawmatic to build software and digital experiences. I lead product direction, design the interfaces, and build the systems behind them. The work spans client websites, tools for day-to-day operations, and platforms for creative collaboration.</p>
+            <p>I founded Yawmatic to build software and digital experiences. I lead product direction, design the interfaces, and build the systems behind them. The work includes client sites, business tools such as Yawmi and Keep, and Yawmatic Collective for creative collaboration.</p>
             <div className="portfolio-actions">
               <a className="portfolio-inline" href="https://yawmatic.online/">Visit Yawmatic <span aria-hidden="true">↗</span></a>
               <Link className="portfolio-inline" to="/work?type=yawmatic">Explore Yawmatic projects</Link>
