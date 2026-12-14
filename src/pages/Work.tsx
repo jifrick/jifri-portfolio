@@ -1,78 +1,41 @@
-import React from 'react';
+import { Link, useSearchParams } from 'react-router-dom';
 import { SEO } from '../components/SEO';
-import { SectionHeader } from '../components/SectionHeader';
-import { ProjectItem } from '../components/ProjectItem';
+import { PortfolioGrid } from '../components/PortfolioGrid';
 import { PROJECTS } from '../data/projects';
-import { useReveal } from '../hooks/useReveal';
-import { TextLink } from '../components/TextLink';
-import './Work.css';
+import './Portfolio.css';
 
-export const Work: React.FC = () => {
-  useReveal();
+const filters = [
+  { value: '', label: 'All work' },
+  { value: 'yawmatic', label: 'Yawmatic' },
+  { value: 'independent', label: 'Independent projects' },
+];
 
-  const primaryProjects = PROJECTS.filter((p) => p.isPrimary);
-  const additionalProjects = PROJECTS.filter((p) => !p.isPrimary);
+export function Work() {
+  const [searchParams] = useSearchParams();
+  const selected = filters.find((filter) => filter.value === searchParams.get('type'))?.value ?? '';
+  const projects = selected ? PROJECTS.filter((project) => project.collection === selected) : PROJECTS;
 
   return (
-    <>
-      <SEO
-        title="Selected Work — Jifri C.K."
-        description="Curated digital products, full-stack web applications, SaaS platforms, and digital experiences by Jifri C.K."
-      />
-      <main className="work-page page-container">
-        <header className="page-header">
-          <div className="container reveal">
-            <div className="eyebrow">PORTFOLIO</div>
-            <h1 className="page-title">Selected Work</h1>
-            <p className="body-large" style={{ marginTop: '20px', maxWidth: '650px' }}>
-              A curated collection of full-stack digital products, web applications, SaaS tools, and creative experiences.
-            </p>
-          </div>
-        </header>
-
-        <section className="work-section">
-          <div className="container">
-            <SectionHeader
-              label="01 — Primary Projects"
-              title="Full-Stack Products & Case Studies"
-            />
-            <div className="projects-list">
-              {primaryProjects.map((project) => (
-                <ProjectItem key={project.id} project={project} />
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {additionalProjects.length > 0 && (
-          <section className="work-section additional-section">
-            <div className="container">
-              <SectionHeader
-                label="02 — Additional Work"
-                title="Supporting Platforms & Explorations"
-              />
-              <div className="projects-list">
-                {additionalProjects.map((project) => (
-                  <ProjectItem key={project.id} project={project} />
-                ))}
-              </div>
-            </div>
-          </section>
-        )}
-
-        <section className="creative-teaser-section">
-          <div className="container reveal">
-            <div className="section-label" style={{ marginBottom: '16px' }}>03 — Creative Work</div>
-            <h2 className="section-title">Beyond the Browser</h2>
-            <p className="body-muted" style={{ margin: '16px 0 28px', maxWidth: '600px' }}>
-              Explore JIFRIFLIX video editing, short-form creative content, and visual storytelling work.
-            </p>
-            <TextLink to="/creative">
-              Explore Creative Work
-            </TextLink>
-          </div>
-        </section>
-      </main>
-    </>
+    <main className="page-container portfolio-work">
+      <SEO title="Work" description="Explore Jifri C.K.’s work for Yawmatic and independent projects, from client websites to full-stack web applications." />
+      <header className="container portfolio-page-head">
+        <h1 className="page-title">Work</h1>
+        <p className="body-large">Websites, products, and experiments I’ve built at Yawmatic and independently.</p>
+      </header>
+      <section className="container portfolio-catalog" aria-label="Project catalog">
+        <nav className="portfolio-filters" aria-label="Filter projects">
+          {filters.map((filter) => (
+            <Link
+              key={filter.value}
+              to={filter.value ? `?type=${filter.value}` : '/work'}
+              aria-current={selected === filter.value ? 'page' : undefined}
+            >
+              {filter.label}
+            </Link>
+          ))}
+        </nav>
+        <PortfolioGrid projects={projects} />
+      </section>
+    </main>
   );
-};
+}

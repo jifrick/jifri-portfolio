@@ -1,0 +1,152 @@
+.portfolio-hero {
+  padding: clamp(124px, 14vw, 195px) 0 clamp(44px, 6vw, 84px);
+  background: radial-gradient(ellipse at 90% 0%, #f3e5d5, transparent 58%);
+}
+
+.portfolio-hero-inner,
+.portfolio-founder-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  align-items: end;
+  gap: clamp(24px, 6vw, 88px);
+}
+
+.portfolio-kicker {
+  font-size: .75rem;
+  font-weight: 700;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+  line-height: 1.5;
+}
+
+.portfolio-hero h1 {
+  margin-top: 10px;
+  font-size: clamp(64px, 10vw, 145px);
+  line-height: .9;
+  letter-spacing: -.085em;
+}
+
+.portfolio-hero h1 span { color: var(--accent); }
+.portfolio-intro p {
+  max-width: 29ch;
+  font-size: clamp(20px, 2.05vw, 29px);
+  letter-spacing: -.035em;
+  line-height: 1.24;
+}
+
+.portfolio-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px 24px;
+  margin-top: 22px;
+}
+
+.portfolio-actions .btn, .portfolio-contact .btn { gap: 12px; }
+.portfolio-inline {
+  width: fit-content;
+  font-size: .91rem;
+  font-weight: 650;
+  text-decoration: underline;
+  text-underline-offset: .35em;
+}
+.portfolio-inline:hover { text-decoration-thickness: 2px; }
+
+.portfolio-section { padding: clamp(42px, 6vw, 88px) 0; }
+.portfolio-section-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 14px 28px;
+  margin-bottom: 24px;
+}
+.portfolio-section h2 {
+  font-size: clamp(33px, 5vw, 68px);
+  letter-spacing: -.06em;
+  line-height: 1;
+}
+
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+.portfolio-card {
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: #fdfcf9;
+}
+.portfolio-card-link {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  border-radius: inherit;
+}
+.portfolio-visual {
+  aspect-ratio: 16 / 9;
+  border-radius: 13px 13px 0 0;
+  overflow: hidden;
+  background: #eae6df;
+}
+.portfolio-visual img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  transition: transform var(--trans-smooth);
+}
+.portfolio-card-link:hover img { transform: scale(1.025); }
+.portfolio-visual-text {
+  display: grid;
+  place-items: center;
+  background: #e2e6de;
+  color: #273a30;
+  text-align: center;
+}
+.portfolio-visual-text span {
+  font-size: clamp(26px, 5vw, 65px);
+  font-weight: 650;
+  letter-spacing: -.07em;
+}
+.portfolio-card-info { padding: clamp(18px, 2.4vw, 35px); }
+.portfolio-card-info .portfolio-kicker { color: var(--muted); }
+.portfolio-card-info h3 {
+  margin: 5px 0 6px;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: clamp(25px, 3.2vw, 43px);
+  line-height: 1.04;
+  letter-spacing: -.05em;
+}
+.portfolio-card-info h3 span { font-size: .56em; }
+.portfolio-card-info p:last-child { max-width: 56ch; color: var(--muted); }
+.portfolio-founder { background: #22231f; color: #f7f6f2; }
+.portfolio-founder-inner { align-items: start; }
+.portfolio-founder-inner h2 { margin-top: 6px; }
+.portfolio-founder-inner p:not(.portfolio-kicker) {
+  max-width: 56ch;
+  font-size: clamp(17px, 1.7vw, 22px);
+  line-height: 1.55;
+}
+.portfolio-founder-inner p + p { margin-top: 18px; }
+.portfolio-contact .portfolio-section-head { margin-bottom: 0; align-items: center; }
+.portfolio-page-head { padding-top: clamp(55px, 8vw, 110px); }
+.portfolio-page-head .body-large { margin-top: 18px; max-width: 60ch; }
+.portfolio-catalog { padding: 22px 0 clamp(58px, 8vw, 112px); }
+.portfolio-filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 24px; }
+.portfolio-filters a {
+  padding: 8px 14px;
+  font-size: .875rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-pill);
+}
+.portfolio-filters a:hover { border-color: var(--text); }
+.portfolio-filters a[aria-current] { background: var(--text); color: var(--bg); }
+
+@media (max-width: 720px) {
+  .portfolio-hero-inner, .portfolio-founder-inner, .portfolio-grid { grid-template-columns: 1fr; }
+  .portfolio-hero h1 { font-size: clamp(59px, 15vw, 105px); }
+}

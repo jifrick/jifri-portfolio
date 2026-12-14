@@ -6,8 +6,8 @@ interface SEOProps {
 }
 
 export const SEO: React.FC<SEOProps> = ({
-  title = 'Jifri C.K. — Full-Stack Developer & Video Editor',
-  description = 'Full-Stack Development · Video Editing · UI/UX · Digital Products. I build digital products and craft compelling visuals from idea to reality.'
+  title = 'Jifri C.K. · Full-Stack Developer & Yawmatic Founder',
+  description = 'Portfolio of Jifri C.K., full-stack web developer and founder of Yawmatic. Explore websites, web apps, and software projects.'
 }) => {
   useEffect(() => {
     document.title = title.includes('Jifri C.K.') ? title : `${title} — Jifri C.K.`;

@@ -12,7 +12,7 @@ export const Footer: React.FC = () => {
             <Link to="/" className="footer-brand">
               Jifri C.K.<span className="dot"></span>
             </Link>
-            <div className="footer-sub">Full-Stack Developer & Video Editor · Digital Builder</div>
+            <div className="footer-sub">Full-stack developer &amp; founder of <a href="https://yawmatic.online/">Yawmatic</a></div>
           </div>
 
           <div className="footer-links">
@@ -36,7 +36,6 @@ export const Footer: React.FC = () => {
 
         <div className="copyright">
           <span>© 2026 Jifri C.K.</span>
-          <span>Built with intention.</span>
         </div>
       </div>
     </footer>
