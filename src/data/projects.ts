@@ -17,7 +17,8 @@ export interface Project {
   number: string;
   name: string;
   category: string;
-  status: 'Building' | 'Preparing for launch' | 'Live';
+  collection: 'yawmatic' | 'independent';
+  status: 'Building' | 'Preparing for launch' | 'Live' | 'Prototype' | 'Demo available';
   year?: string;
   coreHeadline: string;
   shortDescription: string;
@@ -45,55 +46,58 @@ export interface Project {
 export const PROJECTS: Project[] = [
   {
     id: 'yawmatic',
+    collection: 'yawmatic',
     number: '01',
     name: 'YAWMATIC',
-    category: 'Creative Technology · Brand · Digital Experience',
-    status: 'Building',
+    category: "Company website",
+    status: "Live",
     year: '2026',
-    coreHeadline: 'Building a creative technology brand from the ground up.',
-    shortDescription: 'YAWMATIC is my creative technology venture exploring the intersection of design, technology and digital experiences.',
-    longDescription: 'YAWMATIC is my creative technology venture exploring the intersection of design, technology and digital experiences. It represents my long-term ambition to combine software development, refined visual identity, and product thinking into meaningful digital tools and experiences. Rather than functioning solely as a developer portfolio item, YAWMATIC is positioned as an independent venture.',
-    problem: 'Creative ventures and technology initiatives often suffer from fragmented visual identity and disconnected technical implementation. YAWMATIC addresses this by combining software engineering, visual brand direction, and user experience into one unified venture.',
+    coreHeadline: "A company website for the studio I founded.",
+    shortDescription: "The public site for the company I founded, with its services, projects, and paths for clients and creative collaborators.",
+    longDescription: "I founded Yawmatic to design and build websites, web apps, and digital products. I developed the company site to show what we do, present our work, and give clients and creators a clear way to get in touch.",
+    problem: "A studio site has to explain what the company builds and make it easy for prospects and creators to find the right next step.",
     approachSteps: ['Brand Identity', 'Digital Experience', 'Component System', 'Full-Stack Implementation'],
     storySections: [
       {
-        eyebrow: '01 — BRAND & DIGITAL EXPERIENCE',
-        title: 'Building an Independent Tech Identity',
-        description: 'Establishing a refined visual identity and scalable web architecture designed to house digital tools, design experiments, and software products.',
-        imageSrc: '/assets/projects/yawmatic.webp',
-        layout: 'full'
-      },
-      {
-        eyebrow: '02 — FRONTEND ARCHITECTURE',
-        title: 'Modular UI & Design System',
-        description: 'Building a modular component architecture in React and TypeScript with fluid responsive layouts and dark/light design system primitives.',
-        layout: 'text-image'
+        "title": "Work, services, and collaboration",
+        "description": "Project pages show what Yawmatic builds. Service pages explain the studio’s offer, and the creator area gives collaborators a separate entry point."
       }
     ],
     role: ['Founder', 'Creative Direction', 'Brand Design', 'UI/UX', 'Full-Stack Development'],
-    techStack: ['React', 'TypeScript', 'Vite', 'Supabase', 'Git', 'GitHub', 'Vercel'],
-    techDetailsGrid: [
-      { label: 'FRONTEND', value: 'React · TypeScript · Vite' },
-      { label: 'BACKEND & DATA', value: 'Supabase' },
-      { label: 'DEPLOYMENT', value: 'Vercel' },
-      { label: 'VERSION CONTROL', value: 'Git · GitHub' }
+    techStack: [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Vite",
+      "Vercel"
     ],
-    outcome: 'An evolving creative technology brand and web platform providing a solid foundation for independent digital products and creative software tools.',
-    liveUrl: 'https://yawmatic.vercel.app',
-    githubUrl: 'https://github.com/jifrick/YAWMATIC.git',
+    techDetailsGrid: [
+      {
+        "label": "FRONTEND",
+        "value": "HTML, CSS, JavaScript"
+      },
+      {
+        "label": "BUILD & HOSTING",
+        "value": "Vite and Vercel"
+      }
+    ],
+    outcome: "The site gives Yawmatic a public home for its services, portfolio, and creator program.",
+    liveUrl: "https://yawmatic.online/",
+    githubUrl: "https://github.com/jifrick/YAWMATIC",
     isPrimary: true,
     imageSrc: '/assets/projects/yawmatic.webp',
     aiDisclosure: 'Built independently with AI-assisted development workflows. AI was used as a development and learning aid for research, implementation assistance, debugging and exploring solutions. Product direction, UX decisions, architecture and final implementation were guided and reviewed by Jifri C.K.'
   },
   {
     id: 'rental-book',
+    collection: 'yawmatic',
     number: '02',
     name: 'Rental Book',
-    category: 'Rental Management · SaaS · Full-Stack Product',
+    category: "Rental management software",
     status: 'Building',
     year: '2026',
     coreHeadline: 'Turning a real rental business into a digital product.',
-    shortDescription: 'Rental Book is a rental management product designed around the workflows of tool and equipment rental businesses.',
+    shortDescription: "Equipment inventory, active rentals, returns, deposits, and customer balances in one workspace.",
     longDescription: 'Rental Book is a rental management product designed around the workflows of tool and equipment rental businesses. The idea came from a real rental business in my family and is being developed as a product that could potentially support other rental businesses as well.',
     problem: 'Tool and machine rental businesses face operational friction tracking items across active rentals, managing deposits, recording equipment returns, and maintaining customer histories on paper.',
     approachSteps: ['Real Business Workflow', 'Product Direction', 'UX Design', 'RLS Database Architecture', 'Working SaaS Product'],
@@ -142,13 +146,14 @@ export const PROJECTS: Project[] = [
   },
   {
     id: 'webinvite',
+    collection: 'yawmatic',
     number: '03',
     name: 'WEBINVITE.IN',
-    category: 'Event Technology · Digital Product · Web Experiences',
+    category: "Event websites",
     status: 'Preparing for launch',
     year: '2026',
     coreHeadline: 'Turning invitations into digital experiences.',
-    shortDescription: 'WEBINVITE.IN is a digital invitation and event website product for occasions such as weddings, birthdays, engagements, anniversaries, and special occasions.',
+    shortDescription: "Shareable event sites with schedules, venue directions, galleries, and RSVPs.",
     longDescription: 'WEBINVITE.IN converts traditional paper invitations into interactive web experiences. Built to give event hosts custom event landing pages with event schedules, location directions, RSVP management, and gallery showcases.',
     problem: 'Traditional paper invitations lack interactive capabilities such as instant location directions, schedule timelines, dynamic RSVP tracking, and multimedia event galleries.',
     approachSteps: ['Paper Invitation', 'Digital Event Landing Page', 'RSVP & Schedule Engine', 'Responsive Web Experience'],
@@ -176,13 +181,14 @@ export const PROJECTS: Project[] = [
   },
   {
     id: 'badrulhuda',
+    collection: 'yawmatic',
     number: '04',
     name: 'Badrulhuda Academy',
-    category: 'Institutional Website · Client Project',
+    category: "Client website",
     status: 'Live',
     year: '2025',
     coreHeadline: 'A website I built for an institution I once studied at.',
-    shortDescription: 'Badrulhuda Academy is an institutional website project where I understood the organization\'s needs and developed a digital solution that the academy currently uses.',
+    shortDescription: "An academy website that brings admissions, academic programs, facilities, and events together.",
     longDescription: 'Badrulhuda Academy is an institutional website built for an educational academy I once attended. I translated institutional requirements into a structured, accessible web presence covering admissions, academic programs, facilities, events, and charity initiatives.',
     problem: 'The academy required a clear, accessible digital presence to present academic programs, admission requirements, campus facilities, and charity projects to prospective students, parents, and donors.',
     approachSteps: ['Institutional Requirements', 'Information Architecture', 'Accessible Web Design', 'Production Deployment'],
@@ -196,11 +202,20 @@ export const PROJECTS: Project[] = [
       }
     ],
     role: ['UI/UX', 'Web Design', 'Frontend Development', 'Information Architecture', 'Content Structure'],
-    techStack: ['HTML5', 'CSS3', 'JavaScript', 'Git', 'GitHub'],
+    techStack: [
+      "Next.js",
+      "React",
+      "TypeScript"
+    ],
     techDetailsGrid: [
-      { label: 'CORE STACK', value: 'HTML5 · CSS3 · JavaScript' },
-      { label: 'STRUCTURE', value: 'Semantic Information Architecture' },
-      { label: 'STATUS', value: 'Live in Production (badrulhuda.com)' }
+      {
+        "label": "FRONTEND",
+        "value": "Next.js, React, TypeScript"
+      },
+      {
+        "label": "SCOPE",
+        "value": "Admissions, courses, and public information"
+      }
     ],
     outcome: 'A live institutional website currently utilized by Badrulhuda Academy to manage public admissions, program listings, and community communication.',
     liveUrl: 'https://www.badrulhuda.com',
@@ -211,14 +226,15 @@ export const PROJECTS: Project[] = [
   },
   {
     id: 'yawmatic-collective',
+    collection: 'yawmatic',
     number: '05',
-    name: 'YAWMATIC Collective',
-    category: 'Web Application · Digital Platform / Creative Collaboration Platform',
+    name: "Yawmatic Collective",
+    category: "Creator platform",
     status: 'Building',
     year: '2026',
     coreHeadline: 'A platform expanding on creative collaboration and application workflows.',
-    shortDescription: 'YAWMATIC Collective is a digital web platform supporting user accounts, database storage, and responsive application dashboards.',
-    longDescription: 'YAWMATIC Collective functions as a supporting platform within the YAWMATIC ecosystem. It features user authentication, private database storage, structured application UI, and responsive interaction workflows.',
+    shortDescription: "A platform for creator discovery, applications, onboarding, and member dashboards.",
+    longDescription: "The Collective supports Yawmatic’s creator program. It includes a public creator directory and application flow, alongside accounts and a private dashboard for members.",
     problem: 'Supporting creative ventures requires dedicated web application infrastructure, authentication flows, and private database storage tailored for collaborative tools.',
     approachSteps: ['Ecosystem Strategy', 'User Authentication', 'Database Schema', 'Application Dashboard'],
     storySections: [
@@ -231,16 +247,179 @@ export const PROJECTS: Project[] = [
       }
     ],
     role: ['Product Design', 'UI/UX', 'Full-Stack Development', 'Database Schema'],
-    techStack: ['React', 'TypeScript', 'Vite', 'Supabase', 'PostgreSQL', 'Supabase Auth', 'Supabase Storage', 'Git', 'GitHub', 'Vercel'],
+    techStack: [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Supabase",
+      "PostgreSQL",
+      "Vercel"
+    ],
     techDetailsGrid: [
-      { label: 'FRONTEND', value: 'React · TypeScript · Vite' },
-      { label: 'BACKEND SERVICES', value: 'Supabase Auth · Supabase Storage' },
-      { label: 'DATABASE', value: 'PostgreSQL' },
-      { label: 'DEPLOYMENT', value: 'Vercel' }
+      {
+        "label": "FRONTEND",
+        "value": "HTML, CSS, JavaScript"
+      },
+      {
+        "label": "ACCOUNTS & DATA",
+        "value": "Supabase and PostgreSQL"
+      }
     ],
     outcome: 'A scalable web application platform expanding the capabilities of the YAWMATIC digital ecosystem.',
     isPrimary: true,
-    imageSrc: '/assets/projects/yawmatic-collective.webp'
+    imageSrc: '/assets/projects/yawmatic-collective.webp',
+    liveUrl: "https://yawmatic.online/creators"
+  },
+  {
+    "id": "kaithaangu",
+    "name": "Kaithaangu",
+    "category": "Community giving",
+    "collection": "yawmatic",
+    "status": "Building",
+    "coreHeadline": "A way to pass usable items on to people who need them.",
+    "shortDescription": "A community giving platform for listing surplus goods and coordinating handovers.",
+    "longDescription": "Kaithaangu brings item listings and handover coordination into one workflow. It’s designed for non-commercial giving and keeps recipient privacy in view.",
+    "role": [
+      "Product design",
+      "Full-stack development"
+    ],
+    "techStack": [
+      "React",
+      "TypeScript",
+      "Supabase"
+    ],
+    "approachSteps": [
+      "Item listings",
+      "Recipient requests",
+      "Handover coordination"
+    ],
+    "imageSrc": "/assets/projects/kaithaangu.png",
+    "number": "06",
+    "isPrimary": false
+  },
+  {
+    "id": "helplink",
+    "name": "HelpLink",
+    "category": "Community resources",
+    "collection": "yawmatic",
+    "status": "Building",
+    "coreHeadline": "Useful opportunities in one searchable directory.",
+    "shortDescription": "Find scholarships, internships, developer tools, and community support in a searchable directory.",
+    "longDescription": "HelpLink makes it easier to discover and share educational opportunities and public-interest resources. People can filter and bookmark listings, submit resources, and report outdated entries for review.",
+    "role": [
+      "Product design",
+      "Full-stack development"
+    ],
+    "techStack": [
+      "Python",
+      "FastAPI",
+      "JavaScript"
+    ],
+    "githubUrl": "https://github.com/jifrick/HelpLink",
+    "approachSteps": [
+      "Resource discovery",
+      "Community submissions",
+      "Moderation"
+    ],
+    "imageSrc": "/assets/projects/helplink.webp",
+    "number": "07",
+    "isPrimary": false
+  },
+  {
+    "id": "freshflow",
+    "name": "FreshFlow",
+    "category": "Food supply software",
+    "collection": "independent",
+    "status": "Demo available",
+    "coreHeadline": "A workspace for suppliers managing fresh stock.",
+    "shortDescription": "A demo that helps suppliers prioritize fresh inventory and compare it with buyer demand.",
+    "longDescription": "FreshFlow helps suppliers identify stock that needs attention, compare available actions with buyer demand, and record the outcome. The interactive demo uses sample inventory and offers.",
+    "role": [
+      "Product design",
+      "Full-stack development"
+    ],
+    "techStack": [
+      "React",
+      "TypeScript",
+      "Supabase"
+    ],
+    "githubUrl": "https://github.com/jifrick/freshflow",
+    "approachSteps": [
+      "Inventory review",
+      "Buyer matching",
+      "Outcome tracking"
+    ],
+    "imageSrc": "/assets/projects/freshflow.png",
+    "number": "08",
+    "isPrimary": false
+  },
+  {
+    "id": "rainready",
+    "name": "RainReady",
+    "category": "Weather mapping prototype",
+    "collection": "independent",
+    "status": "Prototype",
+    "coreHeadline": "An interactive map for exploring local flood risk.",
+    "shortDescription": "A map prototype that combines rainfall forecasts and flood-prone locations.",
+    "longDescription": "RainReady explores how hourly rainfall forecasts, mapped hotspots, and community reports can be presented in a street-level map. It was built as a prototype.",
+    "role": [
+      "Interface design",
+      "Full-stack development"
+    ],
+    "techStack": [
+      "Python",
+      "FastAPI",
+      "Leaflet",
+      "Gemini"
+    ],
+    "approachSteps": [
+      "Map interaction",
+      "Forecast integration",
+      "Community reports"
+    ],
+    "number": "09",
+    "isPrimary": false
+  },
+  {
+    "id": "skillmap",
+    "name": "SkillMap",
+    "category": "Learning dashboard",
+    "collection": "independent",
+    "status": "Prototype",
+    "coreHeadline": "Track skills and turn gaps into a learning plan.",
+    "shortDescription": "A dashboard prototype for skills, learning roadmaps, projects, and public profiles.",
+    "longDescription": "SkillMap brings onboarding, skill tracking, learning roadmaps, project records, and gap analysis into one web application.",
+    "role": [
+      "Product design",
+      "Web development"
+    ],
+    "techStack": [
+      "React",
+      "TypeScript",
+      "Vite"
+    ],
+    "number": "10",
+    "isPrimary": false
+  },
+  {
+    "id": "museum",
+    "name": "Museum",
+    "category": "Interactive 3D prototype",
+    "collection": "independent",
+    "status": "Prototype",
+    "coreHeadline": "A browser-based 3D gallery.",
+    "shortDescription": "An interactive 3D museum with guided tours and editable exhibits.",
+    "longDescription": "Museum explores presenting exhibits in a walkable 3D space. The prototype includes guided stops, desktop and touch controls, and a curator mode for editing and saving gallery layouts.",
+    "role": [
+      "Interaction design",
+      "Web development"
+    ],
+    "techStack": [
+      "React",
+      "TypeScript",
+      "Three.js"
+    ],
+    "number": "11",
+    "isPrimary": false
   }
 ];
-
