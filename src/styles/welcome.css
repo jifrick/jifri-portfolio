@@ -1,0 +1,79 @@
+#welcome:not([hidden]) {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: grid;
+  place-items: center;
+  background: #050505;
+  color: #fffefa;
+  font-family: "Instrument Sans", Arial, sans-serif;
+  animation: lift-welcome .62s cubic-bezier(.76,0,.24,1) 2.65s both;
+}
+
+html:has(#welcome:not([hidden])) { overflow: hidden; }
+
+.greetings {
+  display: grid;
+  place-items: center;
+  font-size: clamp(24px, min(9vw, 8vh), 72px);
+  line-height: 1.2;
+  letter-spacing: -.055em;
+  font-weight: 500;
+}
+
+.greetings > * { grid-area: 1 / 1; }
+.greetings > span {
+  display: flex;
+  align-items: center;
+  gap: .33em;
+  white-space: nowrap;
+  animation: greet .88s ease both;
+}
+.greetings > span::before {
+  content: '';
+  background: #d7ff7e;
+  width: .21em;
+  height: .21em;
+  border-radius: 50%;
+}
+.greetings > span:nth-child(2) { animation-delay: .78s; animation-duration: .61s; }
+.greetings > span:nth-child(3) { animation-delay: 1.29s; animation-duration: .66s; }
+.greetings strong {
+  font-size: 1.55em;
+  letter-spacing: -.085em;
+  padding: .12em;
+  animation: mark-in .49s cubic-bezier(.18,.82,.22,1.18) 1.89s both;
+}
+.greetings strong span { color: #f35426; }
+
+#welcome button {
+  position: absolute;
+  right: max(24px, 5vw);
+  bottom: max(26px, env(safe-area-inset-bottom));
+  color: #ddd;
+  font-size: 14px;
+  padding: 12px;
+}
+#welcome button:hover { color: #d7ff7e; }
+
+@keyframes greet {
+  0% { opacity: 0; transform: translateY(.35em) rotate(3deg); filter: blur(5px); }
+  25%, 72% { opacity: 1; transform: none; filter: blur(0); }
+  100% { opacity: 0; transform: translateY(-.4em) rotate(-2deg); filter: blur(4px); }
+}
+@keyframes mark-in {
+  from { opacity: 0; transform: scale(.68) rotate(6deg); }
+  to { opacity: 1; transform: rotate(-6deg); }
+}
+@keyframes lift-welcome {
+  from { transform: translateY(0); }
+  to { transform: translateY(-101%); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  #welcome:not([hidden]) + #root .deck-card,
+  #welcome:not([hidden]) + #root .contact-bar {
+    animation: none;
+    opacity: 0;
+  }
+}

@@ -15,6 +15,8 @@
 
   <title>Jifri C.K. · Full-Stack Developer &amp; Yawmatic Founder</title>
 
+  <link rel="stylesheet" href="/src/styles/welcome.css">
+
   <!-- Typography -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -23,7 +25,52 @@
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='16' fill='%23111111'/><circle cx='16' cy='16' r='5' fill='%23D85A30'/></svg>" />
 </head>
 <body>
+  <div id="welcome" hidden>
+    <div class="greetings" aria-hidden="true">
+      <span>Assalamu Alaikum</span>
+      <span lang="es">Hola</span>
+      <span lang="fr">Bonjour</span>
+      <strong>jifri<span>.</span></strong>
+    </div>
+    <button type="button">Skip intro ↗</button>
+  </div>
   <div id="root"></div>
+  <script>
+    (() => {
+      const welcome = document.getElementById('welcome');
+      const root = document.getElementById('root');
+      const motion = matchMedia('(prefers-reduced-motion: reduce)');
+      if (location.pathname !== '/' || location.hash || motion.matches) return;
+      try {
+        if (sessionStorage.getItem('jifri-intro')) return;
+        sessionStorage.setItem('jifri-intro', 'seen');
+      } catch {
+        // Storage can be unavailable in private browsing.
+      }
+
+      function dismiss() {
+        clearTimeout(fallback);
+        welcome.remove();
+        root.inert = false;
+        document.removeEventListener('keydown', onKey);
+        motion.removeEventListener('change', dismiss);
+      }
+
+      function onKey(event) {
+        if (event.key === 'Escape') dismiss();
+      }
+
+      const fallback = setTimeout(dismiss, 4200);
+      welcome.addEventListener('animationend', (event) => {
+        if (event.target === welcome) dismiss();
+      });
+      welcome.querySelector('button').addEventListener('click', dismiss);
+      document.addEventListener('keydown', onKey);
+      motion.addEventListener('change', dismiss);
+      root.inert = true;
+      welcome.hidden = false;
+    })();
+  </script>
   <script type="module" src="/src/main.tsx"></script>
 </body>
 </html>

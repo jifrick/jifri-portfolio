@@ -219,3 +219,14 @@
   .globe { --angle: 5deg; }
   .contact-bar { margin-top: 29px; font-size: 14px; }
 }
+
+@media (prefers-reduced-motion: no-preference) {
+  .intro-copy { animation: intro-rise .48s var(--ease) backwards; }
+  .deck-card { animation-delay: .12s; }
+  .contact-bar { animation: intro-rise .44s var(--ease) .27s backwards; }
+}
+
+@keyframes intro-rise {
+  from { transform: translateY(16px); opacity: 0; }
+  to { transform: none; opacity: 1; }
+}
