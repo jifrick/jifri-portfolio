@@ -18,6 +18,15 @@ export const Navbar: React.FC = () => {
     setMobileMenuOpen(false);
   }, []);
 
+  if (location.pathname === '/') {
+    return (
+      <nav className="studio-nav" aria-label="Home and contact">
+        <Link to="/" aria-label="Jifri C.K. Home" className="studio-mark">jifri<span>.</span></Link>
+        <Link to="/contact" className="studio-cta">Let’s talk <span aria-hidden="true">↗</span></Link>
+      </nav>
+    );
+  }
+
   return (
     <>
       <nav id="navbar" className={`navbar ${isScrolled ? 'scrolled' : ''}`}>
