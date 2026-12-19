@@ -293,7 +293,7 @@ export const PROJECTS: Project[] = [
       "Recipient requests",
       "Handover coordination"
     ],
-    "imageSrc": "/assets/projects/kaithaangu.png",
+    "imageSrc": "/assets/projects/kaithaangu-screen.webp",
     "liveUrl": "https://kaithaangu.vercel.app/",
     "number": "06",
     "isPrimary": false
@@ -322,7 +322,7 @@ export const PROJECTS: Project[] = [
       "Community submissions",
       "Moderation"
     ],
-    "imageSrc": "/assets/projects/helplink.webp",
+    "imageSrc": "/assets/projects/helplink-screen.webp",
     "liveUrl": "https://helplink-flame.vercel.app/",
     "number": "07",
     "isPrimary": false
@@ -351,13 +351,13 @@ export const PROJECTS: Project[] = [
       "Buyer matching",
       "Outcome tracking"
     ],
-    "imageSrc": "/assets/projects/freshflow.png",
+    "imageSrc": "/assets/projects/freshflow-screen.webp",
     "number": "08",
     "isPrimary": false
   },
   {
     "id": "rainready",
-    "imageSrc": "/assets/projects/rainready.png",
+    "imageSrc": "/assets/projects/rainready-screen.webp",
     "name": "RainReady",
     "category": "Weather mapping prototype",
     "collection": "independent",
@@ -385,7 +385,7 @@ export const PROJECTS: Project[] = [
   },
   {
     "id": "skillmap",
-    "imageSrc": "/assets/projects/skillmap.svg",
+    "imageSrc": "/assets/projects/skillmap-screen.webp",
     "name": "SkillMap",
     "category": "Learning dashboard",
     "collection": "independent",
@@ -407,7 +407,7 @@ export const PROJECTS: Project[] = [
   },
   {
     "id": "museum",
-    "imageSrc": "/assets/projects/museum.svg",
+    "imageSrc": "/assets/projects/museum-screen.webp",
     "name": "Museum",
     "category": "Interactive 3D prototype",
     "collection": "independent",
@@ -429,7 +429,7 @@ export const PROJECTS: Project[] = [
   },
   {
     "id": "yawmi",
-    "imageSrc": "/assets/projects/yawmi.svg",
+    "imageSrc": "/assets/projects/yawmi-screen.webp",
     "number": "12",
     "name": "Yawmi Estimate Maker",
     "category": "Business tools",
@@ -453,7 +453,7 @@ export const PROJECTS: Project[] = [
   },
   {
     "id": "yawmatic-keep",
-    "imageSrc": "/assets/projects/yawmatic-keep.svg",
+    "imageSrc": "/assets/projects/yawmatic-keep-screen.webp",
     "number": "13",
     "name": "Yawmatic Keep",
     "category": "Document management",
@@ -478,7 +478,7 @@ export const PROJECTS: Project[] = [
   },
   {
     "id": "yawmatic-moments",
-    "imageSrc": "/assets/projects/yawmatic-moments.svg",
+    "imageSrc": "/assets/projects/yawmatic-moments-screen.webp",
     "number": "14",
     "name": "Yawmatic Moments",
     "category": "Event publishing",
@@ -502,7 +502,7 @@ export const PROJECTS: Project[] = [
   },
   {
     "id": "developer-tools",
-    "imageSrc": "/assets/projects/developer-tools.svg",
+    "imageSrc": "/assets/projects/developer-tools-screen.webp",
     "number": "15",
     "name": "Yawmatic Developer Tools",
     "category": "Browser tools",
@@ -527,7 +527,7 @@ export const PROJECTS: Project[] = [
   },
   {
     "id": "website-planner",
-    "imageSrc": "/assets/projects/website-planner.svg",
+    "imageSrc": "/assets/projects/website-planner-screen.webp",
     "number": "16",
     "name": "Yawmatic Website Planner",
     "category": "Website planning",
@@ -550,7 +550,7 @@ export const PROJECTS: Project[] = [
   },
   {
     "id": "yawmatic-skills",
-    "imageSrc": "/assets/projects/yawmatic-skills.svg",
+    "imageSrc": "/assets/projects/yawmatic-skills-screen.webp",
     "number": "17",
     "name": "Yawmatic Skills",
     "category": "AI workflows",
@@ -574,7 +574,7 @@ export const PROJECTS: Project[] = [
   },
   {
     "id": "paperplay",
-    "imageSrc": "/assets/projects/paperplay.svg",
+    "imageSrc": "/assets/projects/paperplay-screen.webp",
     "number": "18",
     "name": "PaperPlay",
     "category": "Interactive web app",
