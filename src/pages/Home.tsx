@@ -7,11 +7,47 @@ import './Portfolio.css';
 import './Deck.css';
 
 const cards = [
-  { name: 'About', path: '/about', art: 'bloom', lines: 12 },
-  { name: 'Yawmatic', path: '/work?type=yawmatic', art: 'orbit', lines: 10 },
-  { name: 'Work', path: '/work', art: 'burst', lines: 12 },
-  { name: 'Creative', path: '/creative', art: 'wave', lines: 9 },
-  { name: 'Contact', path: '/contact', art: 'globe', lines: 6 },
+  {
+    name: 'About', path: '/about', art: 'bloom',
+    icon: (
+      <>
+        <circle cx="24" cy="15" r="8.5" />
+        <path d="M8 41v-2c0-7 6.5-11 16-11s16 4 16 11v2Z" />
+      </>
+    ),
+  },
+  {
+    name: 'Yawmatic', path: '/work?type=yawmatic', art: 'orbit',
+    icon: null,
+  },
+  {
+    name: 'Work', path: '/work', art: 'burst',
+    icon: (
+      <>
+        <rect x="5" y="13" width="38" height="28" rx="5" />
+        <path d="M16 13V9a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v4M5 22q19 10 38 0M24 25v5" />
+      </>
+    ),
+  },
+  {
+    name: 'Creative', path: '/creative', art: 'wave',
+    icon: (
+      <>
+        <rect x="5" y="18" width="38" height="24" rx="4" />
+        <path d="M5 21 3.5 14a2 2 0 0 1 1.6-2.4L38 5a2 2 0 0 1 2.3 1.6l1.2 5.5L6 19M13 10l6 6m6-8 6 6" />
+        <path d="M21 25v10l9-5Z" fill="currentColor" strokeWidth="2" />
+      </>
+    ),
+  },
+  {
+    name: 'Contact', path: '/contact', art: 'globe',
+    icon: (
+      <>
+        <rect x="4" y="9" width="40" height="30" rx="5" />
+        <path d="m6 12 15 13a4.5 4.5 0 0 0 6 0l15-13M6 36l12-11m24 11L30 25" />
+      </>
+    ),
+  },
 ];
 
 const email = 'jifri.chakkalan@gmail.com';
@@ -67,9 +103,14 @@ export function Home() {
             <Link to={card.path} key={card.path} className={`deck-card ${card.art}`}>
               <span className="deck-label">{card.name}<span aria-hidden="true">↗</span></span>
               <span className="deck-art" aria-hidden="true">
-                {Array.from({ length: card.lines }, (_, i) => (
-                  <i key={i} style={{ transform: `rotate(${i * 180 / card.lines}deg)` }} />
-                ))}
+                {card.icon ? (
+                  <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" strokeWidth="3"
+                    strokeLinecap="round" strokeLinejoin="round">
+                    {card.icon}
+                  </svg>
+                ) : (
+                  <span className="yawmatic-symbol" />
+                )}
               </span>
             </Link>
           ))}
