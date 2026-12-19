@@ -9,8 +9,8 @@ export const Footer: React.FC = () => {
       <div className="container">
         <div className="footer-top">
           <div>
-            <Link to="/" className="footer-brand">
-              Jifri C.K.<span className="dot"></span>
+            <Link to="/" className="footer-brand light-signature" aria-label="Jifri C.K. Home">
+              Jifri C.K.
             </Link>
             <div className="footer-sub">Full-stack developer &amp; founder of <a href="https://yawmatic.online/">Yawmatic</a></div>
           </div>

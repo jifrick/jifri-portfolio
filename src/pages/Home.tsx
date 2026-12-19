@@ -90,7 +90,7 @@ export function Home() {
       <SEO />
       <header className="intro-stage">
         <div className="intro-copy">
-          <h1>Jifri C.K<span>.</span></h1>
+          <h1><img src="/assets/jifri-signature.webp" width="2048" height="682" alt="Jifri C.K." /></h1>
           <p>Full-stack web developer and founder of <a href="https://yawmatic.online/">Yawmatic</a>.</p>
           <div className="profile-links">
             <a href="https://github.com/jifrick">GitHub ↗</a>

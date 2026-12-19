@@ -85,7 +85,7 @@ export const ProjectDetail: React.FC = () => {
               <div className="cs-hero-image-wrap">
                 <img
                   src={project.imageSrc}
-                  alt={`${project.name} main interface screenshot`}
+                  alt={`${project.name} project preview`}
                   className="cs-hero-image"
                   loading="eager"
                 />

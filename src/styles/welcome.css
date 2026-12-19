@@ -38,13 +38,27 @@ html:has(#welcome:not([hidden])) { overflow: hidden; }
 }
 .greetings > span:nth-child(2) { animation-delay: .78s; animation-duration: .61s; }
 .greetings > span:nth-child(3) { animation-delay: 1.29s; animation-duration: .66s; }
-.greetings strong {
-  font-size: 1.55em;
-  letter-spacing: -.085em;
-  padding: .12em;
+.greetings .light-signature,
+.footer .light-signature {
+  position: relative;
+  display: block;
+  aspect-ratio: 2048 / 682;
+  font-size: 0;
+  background: center / contain no-repeat url('/assets/jifri-signature.webp');
+}
+.light-signature::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: #fffefa;
+  mask: url('/assets/jifri-signature.webp') center / contain no-repeat;
+  clip-path: inset(0 8% 0 0);
+}
+.footer .light-signature { width: 152px; }
+.greetings .light-signature {
+  width: min(72vw, 345px);
   animation: mark-in .49s cubic-bezier(.18,.82,.22,1.18) 1.89s both;
 }
-.greetings strong span { color: #f35426; }
 
 #welcome button {
   position: absolute;

@@ -21,7 +21,7 @@ export const Navbar: React.FC = () => {
   if (location.pathname === '/') {
     return (
       <nav className="studio-nav" aria-label="Home and contact">
-        <Link to="/" aria-label="Jifri C.K. Home" className="studio-mark">jifri<span>.</span></Link>
+        <Link to="/" aria-label="Jifri C.K. Home" className="studio-mark"><img src="/assets/jifri-signature.webp" width="2048" height="682" alt="Jifri C.K." /></Link>
         <Link to="/contact" className="studio-cta">Let’s talk <span aria-hidden="true">↗</span></Link>
       </nav>
     );
@@ -32,7 +32,7 @@ export const Navbar: React.FC = () => {
       <nav id="navbar" className={`navbar ${isScrolled ? 'scrolled' : ''}`}>
         <div className="container nav-inner">
           <Link to="/" className="logo" aria-label="Jifri C.K. Home">
-            Jifri C.K.<span className="dot"></span>
+            <img src="/assets/jifri-signature.webp" width="2048" height="682" alt="Jifri C.K." />
           </Link>
 
           <div className="nav-links">

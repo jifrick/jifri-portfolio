@@ -10,15 +10,11 @@
   align-items: center;
 }
 
-.studio-mark {
-  font-size: 36px;
-  font-weight: 700;
-  line-height: 1;
-  letter-spacing: -.085em;
-  transform: rotate(-6deg);
+.studio-mark img, .navbar .logo img {
+  display: block;
+  width: clamp(90px, 10vw, 122px);
+  height: auto;
 }
-
-.studio-mark span, .intro-copy h1 span { color: #f35426; }
 .studio-cta, .profile-links, .contact-bar, .deck-label {
   display: flex;
   align-items: center;
@@ -46,12 +42,10 @@
 }
 
 .intro-copy h1 {
-  font-size: clamp(66px, min(8.5vw, 13vh), 126px);
-  letter-spacing: -.062em;
-  font-weight: 600;
-  line-height: 1;
-  padding-right: .07em;
+  width: min(77vw, clamp(245px, 39vh, 380px));
+  margin: 0 auto;
 }
+.intro-copy h1 img { width: 100%; height: auto; }
 
 .intro-copy p {
   margin: 15px auto 0;
@@ -192,11 +186,9 @@
 .deck-card:focus-visible { z-index: 5; transform: translateY(-6%); outline: 3px solid #151515; }
 @media (max-width: 740px) {
   .studio-nav { width: 89%; }
-  .studio-mark { font-size: 30px; }
   .studio-cta { font-size: 14px; gap: 8px; }
   .studio-cta span { width: 36px; height: 36px; }
   .intro-stage { padding-top: 108px; }
-  .intro-copy h1 { font-size: clamp(51px, 15vw, 82px); }
   .intro-copy p { max-width: 90%; font-size: 19px; }
   .profile-links { margin-top: 20px; font-size: 13px; }
   .profile-links a { padding: 0 11px; }

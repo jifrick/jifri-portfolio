@@ -357,6 +357,7 @@ export const PROJECTS: Project[] = [
   },
   {
     "id": "rainready",
+    "imageSrc": "/assets/projects/rainready.png",
     "name": "RainReady",
     "category": "Weather mapping prototype",
     "collection": "independent",
@@ -384,6 +385,7 @@ export const PROJECTS: Project[] = [
   },
   {
     "id": "skillmap",
+    "imageSrc": "/assets/projects/skillmap.svg",
     "name": "SkillMap",
     "category": "Learning dashboard",
     "collection": "independent",
@@ -405,6 +407,7 @@ export const PROJECTS: Project[] = [
   },
   {
     "id": "museum",
+    "imageSrc": "/assets/projects/museum.svg",
     "name": "Museum",
     "category": "Interactive 3D prototype",
     "collection": "independent",
@@ -426,6 +429,7 @@ export const PROJECTS: Project[] = [
   },
   {
     "id": "yawmi",
+    "imageSrc": "/assets/projects/yawmi.svg",
     "number": "12",
     "name": "Yawmi Estimate Maker",
     "category": "Business tools",
@@ -449,6 +453,7 @@ export const PROJECTS: Project[] = [
   },
   {
     "id": "yawmatic-keep",
+    "imageSrc": "/assets/projects/yawmatic-keep.svg",
     "number": "13",
     "name": "Yawmatic Keep",
     "category": "Document management",
@@ -473,6 +478,7 @@ export const PROJECTS: Project[] = [
   },
   {
     "id": "yawmatic-moments",
+    "imageSrc": "/assets/projects/yawmatic-moments.svg",
     "number": "14",
     "name": "Yawmatic Moments",
     "category": "Event publishing",
@@ -496,6 +502,7 @@ export const PROJECTS: Project[] = [
   },
   {
     "id": "developer-tools",
+    "imageSrc": "/assets/projects/developer-tools.svg",
     "number": "15",
     "name": "Yawmatic Developer Tools",
     "category": "Browser tools",
@@ -520,6 +527,7 @@ export const PROJECTS: Project[] = [
   },
   {
     "id": "website-planner",
+    "imageSrc": "/assets/projects/website-planner.svg",
     "number": "16",
     "name": "Yawmatic Website Planner",
     "category": "Website planning",
@@ -542,6 +550,7 @@ export const PROJECTS: Project[] = [
   },
   {
     "id": "yawmatic-skills",
+    "imageSrc": "/assets/projects/yawmatic-skills.svg",
     "number": "17",
     "name": "Yawmatic Skills",
     "category": "AI workflows",
@@ -565,6 +574,7 @@ export const PROJECTS: Project[] = [
   },
   {
     "id": "paperplay",
+    "imageSrc": "/assets/projects/paperplay.svg",
     "number": "18",
     "name": "PaperPlay",
     "category": "Interactive web app",
