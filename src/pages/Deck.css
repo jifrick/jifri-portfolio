@@ -262,3 +262,31 @@
   .sunrise { top: 50%; width: 225%; height: 48%; transform: rotate(-19deg); }
   .hero-social { font-size: 14px; }
 }
+
+.hero-photo {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(42vw, 58svh, 800px);
+  top: calc(clamp(128px, 17svh, 204px) + min(6.2vw, 112px));
+  pointer-events: none;
+  mask-image: linear-gradient(transparent 0%, black 6%, black 69%, transparent 100%),
+              linear-gradient(90deg, transparent, black 12%, black 88%, transparent);
+  mask-composite: intersect;
+}
+.hero-info { position: relative; }
+@media (min-width: 741px) {
+  .portrait-hero { min-height: max(680px, 98svh); }
+  .hero-bio { max-width: 29%; }
+  .hero-social { gap: 1.5vw; }
+}
+@media (max-width: 740px) {
+  .hero-photo { top: 23%; width: min(88vw, 45svh); }
+  .portrait-hero { min-height: max(760px, 100svh); gap: 320px; }
+  .hero-name p { font-size: 4.7vw; }
+  .hero-bio p { max-width: 33ch; }
+}
+@media (min-width: 741px) and (max-aspect-ratio: 1/1) {
+  .hero-photo { width: 56vw; top: 29%; }
+  .hero-bio { max-width: 40%; }
+}

@@ -99,6 +99,16 @@ export function Home() {
           </h1>
           <p><span>Full-stack</span> <span>Developer</span></p>
         </div>
+        <svg className="hero-photo" viewBox="0 0 1086 1448" role="img" aria-label="Portrait of Jifri C.K.">
+          <defs>
+            {/* Key the light backdrop out at render time, retaining the original photograph. */}
+            <filter id="portrait-key" colorInterpolationFilters="sRGB" x="0" y="0" width="100%" height="100%">
+              <feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  -4.5 0 0 0 3.35" />
+              <feComposite in2="SourceGraphic" operator="in" />
+            </filter>
+          </defs>
+          <image href="/assets/jifri-portrait.webp" width="1086" height="1448" filter="url(#portrait-key)" />
+        </svg>
         <div className="hero-info">
           <div className="hero-bio">
             <p>I’m Jifri, founder of <a href="https://yawmatic.online/">Yawmatic</a>. I design and build websites and web apps for businesses.</p>
