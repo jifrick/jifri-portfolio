@@ -22,7 +22,7 @@ main.portfolio-work { padding-top: 76px; }
 .reel-head a:hover { background: var(--bg); color: var(--text); }
 .reel-stage {
   position: relative;
-  height: calc(var(--width) * .69 + clamp(130px, 13vw, 240px));
+  height: calc(var(--width) * .55 + clamp(130px, 13vw, 240px));
   touch-action: pan-y pinch-zoom;
 }
 .reel-card {
@@ -30,37 +30,28 @@ main.portfolio-work { padding-top: 76px; }
   top: 50%;
   left: 50%;
   width: var(--width);
-  padding: 5px;
+  overflow: hidden;
   border-radius: 16px;
   background: var(--bg);
   color: var(--text);
   box-shadow: 0 12px 26px #0003;
 }
 .reel-photo {
-  display: grid;
-  place-items: center;
-  aspect-ratio: 1.5;
-  border-radius: 12px;
-  overflow: hidden;
-  background: #e3d9cb;
-}
-.reel-card:nth-child(5n+1) .reel-photo { background: #ed936f; }
-.reel-card:nth-child(5n+2) .reel-photo { background: #b7cab9; }
-.reel-card:nth-child(5n+3) .reel-photo { background: #a8bcd9; }
-.reel-card:nth-child(5n+4) .reel-photo { background: #c5b9da; }
-.reel-photo img {
   display: block;
-  width: 89%;
-  max-height: 95%;
-  object-fit: contain;
-  border-radius: 5px;
-  box-shadow: 0 10px 30px #13121130;
+  position: relative;
+  aspect-ratio: 1.85;
+  overflow: hidden;
+}
+.reel-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
   transition: transform .45s var(--ease);
 }
-.reel-label { font-size: clamp(15px, 1.28vw, 23px); font-weight: 600; letter-spacing: -.04em; padding: 12px 10px 7px; gap: 6px; }
+.reel-label { font-size: clamp(15px, 1.28vw, 23px); font-weight: 600; letter-spacing: -.04em; padding: 12px 14px; gap: 6px; }
 .reel-label span { border: 1px solid #1116; border-radius: 50%; width: 1.8em; flex: none; aspect-ratio: 1; display: grid; place-items: center; }
 .reel-card:hover .reel-label span { background: var(--text); color: var(--bg); }
-.reel-card:hover img { transform: scale(1.055); }
+.reel-card:hover img { transform: scale(1.035); }
 .reel-foot { display: grid; grid-template-columns: 1fr auto 1fr; gap: 12px; font-size: 16px; }
 .reel-position { font-variant-numeric: tabular-nums; color: var(--dark-muted); }
 .reel-position b { color: var(--bg); }

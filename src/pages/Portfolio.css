@@ -117,3 +117,23 @@
 @media (max-width: 720px) {
   .portfolio-founder-inner, .portfolio-grid { grid-template-columns: 1fr; }
 }
+
+/* Remove the baked-in mats on the original five mockups. */
+:is(.portfolio-visual,.reel-photo,.work-print,.cs-hero-image-wrap,.story-frame) img[src$="/yawmatic.webp"] { --crop: 1.125; }
+:is(.portfolio-visual,.reel-photo,.work-print,.cs-hero-image-wrap,.story-frame) img[src$="/rental-book.webp"] { --crop: 1.07; }
+:is(.portfolio-visual,.reel-photo,.work-print,.cs-hero-image-wrap,.story-frame) img[src$="/badrulhuda.webp"] { --crop: 1.12; }
+:is(.portfolio-visual,.reel-photo,.work-print,.cs-hero-image-wrap,.story-frame) img[src$="/webinvite.webp"] { --crop: 1.09; }
+:is(.portfolio-visual,.reel-photo,.work-print,.cs-hero-image-wrap,.story-frame) img[src$="/yawmatic-collective.webp"] { --crop: 1.19; }
+:is(.portfolio-visual,.reel-photo,.work-print,.cs-hero-image-wrap,.story-frame) img {
+  scale: var(--crop, 1);
+  object-position: center;
+}
+.cs-hero-image-wrap, .story-frame {
+  overflow: hidden;
+  border-radius: var(--radius-md);
+}
+:is(.cs-hero-image-wrap,.story-frame) img:is([src$="/yawmatic.webp"],[src$="/webinvite.webp"],[src$="/rental-book.webp"],[src$="/badrulhuda.webp"],[src$="/yawmatic-collective.webp"]) {
+  aspect-ratio: 1.85;
+  object-fit: cover;
+}
+:is(.cs-hero-image-wrap,.story-frame) img[src$="/yawmatic-collective.webp"] { aspect-ratio: 2.1; --crop: 1.13; }

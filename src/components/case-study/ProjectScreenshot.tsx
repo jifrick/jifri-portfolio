@@ -25,12 +25,12 @@ export const ProjectScreenshot: React.FC<ProjectScreenshotProps> = ({ section, i
         </div>
         {section.imageSrc && (
           <div className="cs-story-media">
-            <img
+            <div className="story-frame"><img
               src={section.imageSrc}
               alt={section.title}
               className="cs-screenshot-img"
               loading="lazy"
-            />
+            /></div>
             {section.caption && <figcaption className="cs-caption">{section.caption}</figcaption>}
           </div>
         )}
@@ -43,12 +43,12 @@ export const ProjectScreenshot: React.FC<ProjectScreenshotProps> = ({ section, i
       <div className="cs-story-block cs-story-grid image-text reveal">
         {section.imageSrc && (
           <div className="cs-story-media">
-            <img
+            <div className="story-frame"><img
               src={section.imageSrc}
               alt={section.title}
               className="cs-screenshot-img"
               loading="lazy"
-            />
+            /></div>
             {section.caption && <figcaption className="cs-caption">{section.caption}</figcaption>}
           </div>
         )}
@@ -80,12 +80,12 @@ export const ProjectScreenshot: React.FC<ProjectScreenshotProps> = ({ section, i
 
       {section.imageSrc && (
         <figure className="cs-full-media">
-          <img
+          <div className="story-frame"><img
             src={section.imageSrc}
             alt={section.title}
             className="cs-screenshot-img"
             loading="lazy"
-          />
+          /></div>
           {section.caption && <figcaption className="cs-caption">{section.caption}</figcaption>}
         </figure>
       )}

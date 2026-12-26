@@ -20,9 +20,14 @@ export const Navbar: React.FC = () => {
 
   if (location.pathname === '/') {
     return (
-      <nav className="studio-nav" aria-label="Home and contact">
+      <nav className="studio-nav" aria-label="Portfolio navigation">
         <Link to="/" aria-label="Jifri C.K. Home" className="studio-mark"><img src="/assets/jifri-signature.webp" width="2048" height="682" alt="Jifri C.K." /></Link>
-        <Link to="/contact" className="studio-cta">Let’s talk <span aria-hidden="true">↗</span></Link>
+        <div className="studio-links">
+          <Link to="/work">Work</Link>
+          <Link to="/about">About</Link>
+          <Link to="/creative">Creative</Link>
+        </div>
+        <Link to="/contact" className="studio-cta">Let’s talk <svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true"><path d="M2 14 14 2M3 2h11v11"/></svg></Link>
       </nav>
     );
   }

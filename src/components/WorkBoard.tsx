@@ -106,7 +106,7 @@ export function WorkBoard({ projects }: { projects: Project[] }) {
               }}
             >
               {project.imageSrc
-                ? <img src={project.imageSrc} alt="" draggable={false} />
+                ? <span className="board-image"><img src={project.imageSrc} alt="" draggable={false} /></span>
                 : <span className="print-cover">{project.category}</span>}
               <span className="print-title">{project.name}<span aria-hidden="true">↗</span></span>
             </Link>

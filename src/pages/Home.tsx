@@ -88,16 +88,30 @@ export function Home() {
   return (
     <main>
       <SEO />
-      <header className="intro-stage">
-        <div className="intro-copy">
-          <h1><img src="/assets/jifri-signature.webp" width="2048" height="682" alt="Jifri C.K." /></h1>
-          <p>Full-stack web developer and founder of <a href="https://yawmatic.online/">Yawmatic</a>.</p>
-          <div className="profile-links">
-            <a href="https://github.com/jifrick">GitHub ↗</a>
-            <a href="https://www.instagram.com/jifriflix/">Instagram ↗</a>
-            <a href="https://yawmatic.online/">Yawmatic ↗</a>
+      <header className="portrait-hero">
+        <div className="sunrise" aria-hidden="true" />
+        <div className="hero-name">
+          <h1 aria-label="Jifri C.K.">
+            <svg viewBox="0 0 1200 170" aria-hidden="true">
+              <text x="0" y="147" textLength="1150" lengthAdjust="spacingAndGlyphs">JIFRI C.K</text>
+              <circle cx="1180" cy="133" r="15" />
+            </svg>
+          </h1>
+          <p><span>Full-stack</span> <span>Developer</span></p>
+        </div>
+        <div className="hero-info">
+          <div className="hero-bio">
+            <p>I’m Jifri, founder of <a href="https://yawmatic.online/">Yawmatic</a>. I design and build websites and web apps for businesses.</p>
+            <Link to="/work">View my work <span aria-hidden="true">→</span></Link>
+          </div>
+          <div className="hero-social">
+            <a href="https://github.com/jifrick">GitHub</a>
+            <a href="https://www.instagram.com/jifriflix/">Instagram</a>
+            <a href="https://yawmatic.online/">Yawmatic</a>
           </div>
         </div>
+      </header>
+      <div className="intro-stage">
         <nav className="card-fan" aria-label="Explore my portfolio">
           {cards.map((card) => (
             <Link to={card.path} key={card.path} className={`deck-card ${card.art}`}>
@@ -116,7 +130,7 @@ export function Home() {
           ))}
         </nav>
         <ContactBar />
-      </header>
+      </div>
 
       <WorkReel projects={featured} home />
 
