@@ -74,3 +74,14 @@
     display: block;
   }
 }
+
+.site-wordmark {
+  font-family: var(--font-sans);
+  font-size: clamp(20px, 1.8vw, 28px);
+  font-weight: 600;
+  letter-spacing: -.045em;
+  line-height: 1;
+  white-space: nowrap;
+}
+.site-wordmark span { color: var(--accent); }
+.studio-mark .site-wordmark span { color: #ff7141; }

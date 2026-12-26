@@ -5,6 +5,10 @@ import { NAV_ITEMS } from '../data/navigation';
 import { MobileMenu } from './MobileMenu';
 import './Navbar.css';
 
+function Wordmark() {
+  return <span className="site-wordmark">Jifri C.K<span>.</span></span>;
+}
+
 export const Navbar: React.FC = () => {
   const isScrolled = useScroll(12);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -21,7 +25,7 @@ export const Navbar: React.FC = () => {
   if (location.pathname === '/') {
     return (
       <nav className="studio-nav" aria-label="Portfolio navigation">
-        <Link to="/" aria-label="Jifri C.K. Home" className="studio-mark"><img src="/assets/jifri-signature.webp" width="2048" height="682" alt="Jifri C.K." /></Link>
+        <Link to="/" aria-label="Jifri C.K. Home" className="studio-mark"><Wordmark /></Link>
         <div className="studio-links">
           <Link to="/work">Work</Link>
           <Link to="/about">About</Link>
@@ -37,7 +41,7 @@ export const Navbar: React.FC = () => {
       <nav id="navbar" className={`navbar ${isScrolled ? 'scrolled' : ''}`}>
         <div className="container nav-inner">
           <Link to="/" className="logo" aria-label="Jifri C.K. Home">
-            <img src="/assets/jifri-signature.webp" width="2048" height="682" alt="Jifri C.K." />
+            <Wordmark />
           </Link>
 
           <div className="nav-links">

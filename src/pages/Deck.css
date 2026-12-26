@@ -9,11 +9,6 @@
   align-items: center;
 }
 
-.studio-mark img, .navbar .logo img {
-  display: block;
-  width: clamp(90px, 10vw, 122px);
-  height: auto;
-}
 .contact-bar, .deck-label { display:flex; align-items:center; }
 .intro-stage { text-align:center; background: #fffefa; padding: 12px 0 56px; overflow: hidden; }
 
@@ -167,7 +162,7 @@
   font-size: 15px;
 }
 .studio-mark { width: fit-content; }
-.studio-mark img { filter: brightness(0) invert(1); }
+
 .studio-links, .studio-cta, .hero-social, .hero-bio > a {
   display: flex;
   align-items: center;
@@ -265,13 +260,16 @@
 
 .hero-photo {
   position: absolute;
-  left: 50%;
-  transform: translateX(-50%);
+  inset-inline: 0;
+  margin-inline: auto;
+  height: auto;
   width: min(42vw, 58svh, 800px);
   top: calc(clamp(128px, 17svh, 204px) + min(6.2vw, 112px));
   pointer-events: none;
-  mask-image: linear-gradient(transparent 0%, black 6%, black 69%, transparent 100%),
-              linear-gradient(90deg, transparent, black 12%, black 88%, transparent);
+  /* Keep the original portrait opaque. Only fade the jacket into the horizon. */
+  mask: url('/assets/portrait-outline.svg') center / 100% 100% no-repeat,
+        linear-gradient(black 74%, transparent 100%),
+        linear-gradient(90deg, transparent, black 10%, black 90%, transparent);
   mask-composite: intersect;
 }
 .hero-info { position: relative; }
