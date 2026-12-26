@@ -267,7 +267,7 @@
   top: calc(clamp(128px, 17svh, 204px) + min(6.2vw, 112px));
   pointer-events: none;
   /* Keep the original portrait opaque. Only fade the jacket into the horizon. */
-  mask: url('/assets/portrait-outline.svg?v=2') center / 100% 100% no-repeat,
+  mask: url('/assets/portrait-outline.svg') center / 100% 100% no-repeat,
         linear-gradient(black 74%, transparent 100%),
         linear-gradient(90deg, transparent, black 10%, black 90%, transparent);
   mask-composite: intersect;
