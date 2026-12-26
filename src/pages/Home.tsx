@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { SEO } from '../components/SEO';
-import { WorkBoard } from '../components/WorkBoard';
+import { WorkReel } from '../components/WorkReel';
 import { PROJECTS } from '../data/projects';
 import './Portfolio.css';
 import './Deck.css';
@@ -118,15 +118,7 @@ export function Home() {
         <ContactBar />
       </header>
 
-      <section className="portfolio-section featured-board" aria-labelledby="selected-work">
-        <div className="container">
-          <div className="portfolio-section-head">
-            <h2 id="selected-work">Selected work</h2>
-            <Link className="portfolio-inline" to="/work">All projects <span aria-hidden="true">↗</span></Link>
-          </div>
-          <WorkBoard projects={featured} />
-        </div>
-      </section>
+      <WorkReel projects={featured} home />
 
       <section className="portfolio-section portfolio-founder" aria-labelledby="founder-heading">
         <div className="container portfolio-founder-inner">

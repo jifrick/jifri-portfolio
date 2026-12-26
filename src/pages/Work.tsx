@@ -1,3 +1,4 @@
+import { WorkReel } from '../components/WorkReel';
 import { useState } from 'react';
 import { WorkBoard } from '../components/WorkBoard';
 import { Link, useSearchParams } from 'react-router-dom';
@@ -21,11 +22,8 @@ export function Work() {
   return (
     <main className="page-container portfolio-work">
       <SEO title="Work" description="Explore Jifri C.K.’s work for Yawmatic and independent projects, from client websites to full-stack web applications." />
-      <header className="container portfolio-page-head">
-        <h1 className="page-title">Work</h1>
-        <p className="body-large">Websites, products, and experiments I’ve built at Yawmatic and independently.</p>
-      </header>
-      <section className="container portfolio-catalog" aria-label="Project catalog">
+      <WorkReel key={selected} projects={projects} />
+      <section id="project-index" className="container portfolio-catalog" aria-label="Project catalog">
         <nav className="portfolio-filters" aria-label="Filter projects">
           {filters.map((filter) => (
             <Link
